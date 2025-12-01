@@ -1,0 +1,12 @@
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Downloads\Moanso\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\Marcelo\Pictures\Prototipo\FarmaciaSANET\CapaEntidad\obj\Debug\CapaEntidad.pdb
